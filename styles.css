@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  background: #000;
+  overflow: hidden;
+}
+canvas {
+  display: block;
+}
+.note {
+  position: fixed;
+  left: 8px;
+  top: 8px;
+  color: #fff;
+  font-family: system-ui;
+  font-size: 13px;
+  opacity: 0.85;
+  z-index: 10;
+}
